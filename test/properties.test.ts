@@ -7,6 +7,10 @@ describe('properties', () => {
       this.id = id;
       this.name = name;
     }
+
+    method(name: string): void {
+      console.info(`helo ${name} saya ${this.name}`);
+    }
   }
 
   it('properties', () => {
@@ -17,5 +21,11 @@ describe('properties', () => {
     console.info(customer.name);
     console.info(customer.age);
     console.info(customer);
+  });
+
+  it('method', () => {
+    const customer = new Customer(2, 'saber');
+
+    customer.method('jilong');
   });
 });
